@@ -1,7 +1,7 @@
 <p align="right"><b>English</b> | <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="assets/banner.png" alt="a n h e d o n i a" width="100%">
+  <img src="assets/banner.svg" alt="anhedonia" width="100%">
 </p>
 
 <p align="center">
