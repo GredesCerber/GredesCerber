@@ -26,7 +26,7 @@
 
 Код: [agent-crew](https://github.com/GredesCerber/agent-crew) · [claude-mascot](https://github.com/GredesCerber/claude-mascot) · [matstat-lab](https://github.com/GredesCerber/matstat-lab) · [employee-feedback](https://github.com/GredesCerber/employee-feedback) · [EduBase4Teachers](https://github.com/GredesCerber/EduBase4Teachers) · [StayHub](https://github.com/GredesCerber/StayHub)
 
-Ещё: [orchestration-router](https://github.com/GredesCerber/orchestration-router), навык для Codex и Claude Code: выбирает CLI агента под задачу, проверяет лимиты и запускает исполнителей.
+Ещё: [orchestration-router](https://github.com/GredesCerber/orchestration-router) (распределяет задачи между агентами Claude Code и Codex) · [agent-meter](https://github.com/GredesCerber/agent-meter) (локальный монитор расходов и лимитов ИИ-агентов) · [agent-playbook](https://github.com/GredesCerber/agent-playbook) (Claude Code и Codex как маленькая команда).
 
 ## Стек
 
