@@ -1,11 +1,8 @@
 <p align="right"><a href="README.md">English</a> | <b>Русский</b></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1c1c1c&height=210&section=header&text=GredesCerber&fontSize=58&fontColor=d4d4d4&fontAlignY=36&desc=%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D0%98%D0%98-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2%20%C2%B7%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D1%83%D1%87%D1%91%D0%B1%D1%8B&descSize=18&descAlignY=58&animation=fadeIn" alt="GredesCerber" width="100%">
+  <img src="assets/banner.png" alt="a n h e d o n i a" width="100%">
 </p>
-
-<!-- Строка под шапкой: поменяй слово в скобках. Строчные буквы, между ними по одному пробелу. -->
-<p align="center"><samp>[ a n h e d o n i a ]</samp></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=8C8C8C&center=true&vCenter=true&width=640&lines=%D1%83%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C+%D0%B8+%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA;React%2C+TypeScript%2C+Python;%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B+%D0%B4%D0%BB%D1%8F+%D0%98%D0%98-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2;%D1%83%D1%87%D1%83+%D0%B4%D0%B5%D1%82%D0%B5%D0%B9+%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C" alt="учитель и разработчик">
@@ -69,23 +66,6 @@
 </p>
 
 А также: KaTeX, Playwright, node:test, MCP-серверы, навыки и плагины для агентов.
-
-## Статистика GitHub
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=GredesCerber&show_icons=true&hide_border=true&border_radius=10&bg_color=000000&title_color=e0e0e0&text_color=9e9e9e&icon_color=e0e0e0&disable_animations=true">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=GredesCerber&show_icons=true&hide_border=true&border_radius=10&bg_color=000000&title_color=e0e0e0&text_color=9e9e9e&icon_color=e0e0e0&disable_animations=true" width="420">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=GredesCerber&background=000000&ring=e0e0e0&fire=9e9e9e&currStreakNum=e0e0e0&sideNums=e0e0e0&currStreakLabel=e0e0e0&sideLabels=9e9e9e&dates=6b6b6b&stroke=2a2a2a&hide_border=true&border_radius=10&disable_animations=true">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=GredesCerber&background=000000&ring=e0e0e0&fire=9e9e9e&currStreakNum=e0e0e0&sideNums=e0e0e0&currStreakLabel=e0e0e0&sideLabels=9e9e9e&dates=6b6b6b&stroke=2a2a2a&hide_border=true&border_radius=10&disable_animations=true" width="560">
-</picture>
-</p>
-
 
 ## Контакты
 
