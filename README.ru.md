@@ -4,69 +4,49 @@
   <img src="assets/banner.svg" alt="anhedonia" width="100%">
 </p>
 
+<p align="center"><b>GredesCerber</b> · React / TypeScript разработчик<br>Открыт к работе и фрилансу · <a href="https://t.me/GredesCerber">Telegram</a></p>
+
 ## Обо мне
 
-Педагог · Разработчик · Исследователь
-
-- Веб-приложения на React и TypeScript (Vite)
-- Десктоп-приложения на Tauri
-- CLI и MCP-серверы на Node.js
-- Скрипты и утилиты на Python
-- Инструменты для ИИ-агентов: Claude Code, Codex
-- CI на GitHub Actions, тесты на Playwright и node:test
-- Веду детские группы по программированию
-- Вёл команду из пяти человек на [STATUM LAB](https://gredescerber.github.io/matstat-lab/) вдвоём с [punyzxc](https://github.com/punyzxc)
+- Веду группы детей по программированию в KIBERone: Blockly, Kodu Game Lab, Unity, основы ИИ.
+- Вместе с [punyzxc](https://github.com/punyzxc) вёл команду из пяти человек на [STATUM LAB](https://gredescerber.github.io/matstat-lab/); на хакатонах был тимлидом.
+- Делаю веб-приложения на React и TypeScript, десктоп на Tauri и Rust и инструменты для ИИ-агентов (Claude Code, Codex).
+- Студент 4 курса, педагогическое образование по информатике.
 
 ## Проекты
 
 <p align="center">
-<a href="https://github.com/GredesCerber/agent-crew">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=GredesCerber&repo=agent-crew&bg_color=000000&title_color=e0e0e0&text_color=9e9e9e&icon_color=e0e0e0&hide_border=true&border_radius=10">
-  <img alt="agent-crew" src="https://github-readme-stats.vercel.app/api/pin/?username=GredesCerber&repo=agent-crew&bg_color=000000&title_color=e0e0e0&text_color=9e9e9e&icon_color=e0e0e0&hide_border=true&border_radius=10" width="400">
-</picture>
-</a>
-<a href="https://github.com/GredesCerber/matstat-lab">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=GredesCerber&repo=matstat-lab&bg_color=000000&title_color=e0e0e0&text_color=9e9e9e&icon_color=e0e0e0&hide_border=true&border_radius=10">
-  <img alt="matstat-lab" src="https://github-readme-stats.vercel.app/api/pin/?username=GredesCerber&repo=matstat-lab&bg_color=000000&title_color=e0e0e0&text_color=9e9e9e&icon_color=e0e0e0&hide_border=true&border_radius=10" width="400">
-</picture>
-</a>
-<a href="https://github.com/GredesCerber/orchestration-router">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=GredesCerber&repo=orchestration-router&bg_color=000000&title_color=e0e0e0&text_color=9e9e9e&icon_color=e0e0e0&hide_border=true&border_radius=10">
-  <img alt="orchestration-router" src="https://github-readme-stats.vercel.app/api/pin/?username=GredesCerber&repo=orchestration-router&bg_color=000000&title_color=e0e0e0&text_color=9e9e9e&icon_color=e0e0e0&hide_border=true&border_radius=10" width="400">
-</picture>
-</a>
+<a href="https://kiberone-navigator.vercel.app"><img src="assets/cards/kiberone-ru.svg" alt="KIBERone Navigator" width="49%"></a>
+<a href="https://gredescerber.github.io/matstat-lab/"><img src="assets/cards/statum-ru.svg" alt="STATUM LAB" width="49%"></a>
+<a href="https://github.com/GredesCerber/agent-crew"><img src="assets/cards/agentcrew-ru.svg" alt="agent-crew" width="49%"></a>
+<a href="https://github.com/GredesCerber/claude-mascot"><img src="assets/cards/mascot-ru.svg" alt="claude-mascot" width="49%"></a>
 </p>
 
-- **[agent-crew](https://github.com/GredesCerber/agent-crew)**: CLI и MCP-сервер, через который кодинг-агенты работают с GitHub Issues, PR и CI: задачу берут под себя, проверки обязательны, ревью делает другой агент. Node.js, без зависимостей, есть в npm.
-- **[matstat-lab](https://github.com/GredesCerber/matstat-lab)**: STATUM LAB. Эксперименты Монте-Карло с фиксированным seed и 12 лекций по шагам. Работает в браузере и как приложение на Tauri. [Демо](https://gredescerber.github.io/matstat-lab/)
-- **[orchestration-router](https://github.com/GredesCerber/orchestration-router)**: Навык для Codex и Claude Code. Находит установленные CLI агентов, выбирает исполнителя под задачу, следит за лимитами, планирует волны и запускает воркеров. Python.
+KIBERone Navigator: [демо](https://kiberone-navigator.vercel.app) · STATUM LAB: [демо](https://gredescerber.github.io/matstat-lab/) · [код](https://github.com/GredesCerber/matstat-lab) · agent-crew: [код](https://github.com/GredesCerber/agent-crew) · claude-mascot: [код](https://github.com/GredesCerber/claude-mascot)
 
-**Бумажный архипелаг**: скоро.
+Ещё: [orchestration-router](https://github.com/GredesCerber/orchestration-router), навык для Codex и Claude Code: выбирает CLI агента под задачу, проверяет лимиты и запускает исполнителей.
 
 ## Стек
 
 <p align="center">
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=d4d4d4&labelColor=000000&color=111111">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=d4d4d4&labelColor=000000&color=111111">
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=d4d4d4&labelColor=000000&color=111111">
-<img alt="Python" src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=d4d4d4&labelColor=000000&color=111111">
 <img alt="React" src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=d4d4d4&labelColor=000000&color=111111">
 <img alt="Vite" src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=d4d4d4&labelColor=000000&color=111111">
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=d4d4d4&labelColor=000000&color=111111">
+<img alt="Python" src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=d4d4d4&labelColor=000000&color=111111">
+<img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=d4d4d4&labelColor=000000&color=111111">
 <img alt="Tauri" src="https://img.shields.io/badge/Tauri-000000?style=for-the-badge&logo=tauri&logoColor=d4d4d4&labelColor=000000&color=111111">
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=d4d4d4&labelColor=000000&color=111111">
+<img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=d4d4d4&labelColor=000000&color=111111">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=d4d4d4&labelColor=000000&color=111111">
 <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=d4d4d4&labelColor=000000&color=111111">
 <img alt="Git" src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=d4d4d4&labelColor=000000&color=111111">
 <img alt="Linux" src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=d4d4d4&labelColor=000000&color=111111">
 </p>
 
-А также: KaTeX, Playwright, node:test, MCP-серверы, навыки и плагины для агентов.
+Ещё: Playwright, node:test, KaTeX, MCP-серверы, Godot, Blender (Python), Jupyter, PowerShell.
 
 ## Контакты
 
 - Telegram: [@GredesCerber](https://t.me/GredesCerber)
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1c1c1c&height=120&section=footer" alt="" width="100%">
-</p>
