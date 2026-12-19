@@ -84,12 +84,6 @@
 </picture>
 </p>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=GredesCerber&theme=tokyo-night&hide_border=true&area=true&radius=10">
-  <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=GredesCerber&theme=minimal&hide_border=true&area=true&radius=10">
-</picture>
-</p>
 
 <!--
 ## Контакты
