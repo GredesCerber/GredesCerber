@@ -4,10 +4,6 @@
   <img src="assets/banner.svg" alt="anhedonia" width="100%">
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=8C8C8C&center=true&vCenter=true&width=640&lines=teacher+and+developer;React%2C+TypeScript%2C+Python;tools+for+coding+agents;teaching+kids+to+code" alt="teacher and developer">
-</p>
-
 ## About
 
 Educator · Developer · Researcher
