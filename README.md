@@ -85,12 +85,9 @@ Also: KaTeX, Playwright, node:test, MCP servers, agent skills and plugins.
 </p>
 
 
-<!--
 ## Contacts
 
-- hh.ru: [hh]
-- Telegram: [Telegram]
--->
+- Telegram: [@GredesCerber](https://t.me/GredesCerber)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6d28d9,100:06b6d4&height=120&section=footer" alt="" width="100%">
