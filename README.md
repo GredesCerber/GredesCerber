@@ -19,7 +19,7 @@
 <a href="https://github.com/GredesCerber/agent-crew"><img src="assets/cards/agentcrew-en.svg" alt="agent-crew" width="49%"></a>
 <a href="https://github.com/GredesCerber/claude-mascot"><img src="assets/cards/mascot-en.svg" alt="claude-mascot" width="49%"></a>
 <a href="https://gredescerber.github.io/matstat-lab/"><img src="assets/cards/statum-en.svg" alt="STATUM LAB" width="49%"></a>
-<a href="https://employee-feedback-x627.onrender.com/"><img src="assets/cards/feedback-en.svg" alt="employee-feedback" width="49%"></a>
+<a href="https://github.com/GredesCerber/employee-feedback"><img src="assets/cards/feedback-en.svg" alt="employee-feedback" width="49%"></a>
 <a href="https://github.com/GredesCerber/EduBase4Teachers"><img src="assets/cards/edubase-en.svg" alt="EduBase4Teachers" width="49%"></a>
 <a href="https://github.com/GredesCerber/StayHub"><img src="assets/cards/stayhub-en.svg" alt="StayHub" width="49%"></a>
 </p>
