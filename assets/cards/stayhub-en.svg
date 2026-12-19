@@ -7,10 +7,10 @@ text{font-family:'Cascadia Mono','Consolas','DejaVu Sans Mono',monospace} .t{fon
 <defs><pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".025"/></pattern></defs>
 <rect x="1" y="1" width="798" height="208" rx="10" fill="#050505" stroke="#262626"/>
 <rect x="1" y="1" width="798" height="208" rx="10" fill="url(#sl)"/>
-<text x="32" y="52" class="t">KIBERone Navigator</text><rect class="c" x="360" y="31" width="12" height="24" fill="#cfcfcf"/>
-<rect x="673" y="28" width="95" height="24" rx="3" fill="none" stroke="#3a3a3a"/>
-<text x="720" y="45" text-anchor="middle" class="g">LIVE DEMO</text>
-<text x="32" y="96" class="d">Игровой тест для четвероклассников</text><text x="32" y="122" class="d">и CRM для школы программирования.</text>
+<text x="32" y="52" class="t">StayHub</text><rect class="c" x="165" y="31" width="12" height="24" fill="#cfcfcf"/>
+<rect x="691" y="28" width="77" height="24" rx="3" fill="none" stroke="#3a3a3a"/>
+<text x="730" y="45" text-anchor="middle" class="g">WEB APP</text>
+<text x="32" y="96" class="d">Hotel and hostel management: rooms, guests,</text><text x="32" y="122" class="d">bookings with overlap rules, payments, reports.</text>
 <line x1="32" y1="160" x2="768" y2="160" stroke="#1d1d1d"/>
-<text x="32" y="186" class="s">React · TypeScript · Supabase · Vercel</text>
+<text x="32" y="186" class="s">Python · FastAPI · SQLAlchemy · pytest</text>
 </svg>

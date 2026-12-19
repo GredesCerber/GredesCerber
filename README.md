@@ -16,13 +16,15 @@
 ## Projects
 
 <p align="center">
-<a href="https://kiberone-navigator.vercel.app"><img src="assets/cards/kiberone-en.svg" alt="KIBERone Navigator" width="49%"></a>
-<a href="https://gredescerber.github.io/matstat-lab/"><img src="assets/cards/statum-en.svg" alt="STATUM LAB" width="49%"></a>
 <a href="https://github.com/GredesCerber/agent-crew"><img src="assets/cards/agentcrew-en.svg" alt="agent-crew" width="49%"></a>
 <a href="https://github.com/GredesCerber/claude-mascot"><img src="assets/cards/mascot-en.svg" alt="claude-mascot" width="49%"></a>
+<a href="https://gredescerber.github.io/matstat-lab/"><img src="assets/cards/statum-en.svg" alt="STATUM LAB" width="49%"></a>
+<a href="https://employee-feedback-x627.onrender.com/"><img src="assets/cards/feedback-en.svg" alt="employee-feedback" width="49%"></a>
+<a href="https://github.com/GredesCerber/EduBase4Teachers"><img src="assets/cards/edubase-en.svg" alt="EduBase4Teachers" width="49%"></a>
+<a href="https://github.com/GredesCerber/StayHub"><img src="assets/cards/stayhub-en.svg" alt="StayHub" width="49%"></a>
 </p>
 
-KIBERone Navigator: [live demo](https://kiberone-navigator.vercel.app) · STATUM LAB: [demo](https://gredescerber.github.io/matstat-lab/) · [code](https://github.com/GredesCerber/matstat-lab) · agent-crew: [code](https://github.com/GredesCerber/agent-crew) · claude-mascot: [code](https://github.com/GredesCerber/claude-mascot)
+Code: [agent-crew](https://github.com/GredesCerber/agent-crew) · [claude-mascot](https://github.com/GredesCerber/claude-mascot) · [matstat-lab](https://github.com/GredesCerber/matstat-lab) · [employee-feedback](https://github.com/GredesCerber/employee-feedback) · [EduBase4Teachers](https://github.com/GredesCerber/EduBase4Teachers) · [StayHub](https://github.com/GredesCerber/StayHub)
 
 Also: [orchestration-router](https://github.com/GredesCerber/orchestration-router), a skill for Codex and Claude Code that picks an agent CLI per task, checks usage limits and starts workers.
 
