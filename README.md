@@ -4,7 +4,7 @@
   <img src="assets/banner.svg" alt="anhedonia" width="100%">
 </p>
 
-<p align="center"><b>React / TypeScript developer</b><br>Open to work and freelance · <a href="https://t.me/GredesCerber">Telegram</a></p>
+<p align="center"><b>Software developer</b> · web apps, desktop software, developer tools<br>Open to work and freelance · <a href="https://t.me/GredesCerber">Telegram</a></p>
 
 ## About
 
