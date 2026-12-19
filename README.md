@@ -8,7 +8,7 @@
 
 ## About
 
-- Teach programming to groups of kids at KIBERone: Blockly, Kodu Game Lab, Unity, AI basics.
+- Teach kids at KIBERone: programming, logic and algorithms, scripting, 3D, game design and game development, computer literacy, AI basics.
 - Co-led a team of five on [STATUM LAB](https://gredescerber.github.io/matstat-lab/) with [punyzxc](https://github.com/punyzxc); team lead at hackathons.
 - Build web apps in React and TypeScript, desktop apps with Tauri and Rust, and tools for AI coding agents (Claude Code, Codex).
 - 4th-year student, informatics teacher education.
