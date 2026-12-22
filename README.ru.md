@@ -16,12 +16,12 @@
 ## Проекты
 
 <p align="center">
-<a href="https://github.com/GredesCerber/agent-crew"><img src="assets/cards/agentcrew-ru.svg" alt="agent-crew" width="49%"></a>
-<a href="https://github.com/GredesCerber/claude-mascot"><img src="assets/cards/mascot-ru.svg" alt="claude-mascot" width="49%"></a>
-<a href="https://gredescerber.github.io/matstat-lab/"><img src="assets/cards/statum-ru.svg" alt="STATUM LAB" width="49%"></a>
-<a href="https://github.com/GredesCerber/employee-feedback"><img src="assets/cards/feedback-ru.svg" alt="employee-feedback" width="49%"></a>
-<a href="https://github.com/GredesCerber/EduBase4Teachers"><img src="assets/cards/edubase-ru.svg" alt="EduBase4Teachers" width="49%"></a>
-<a href="https://github.com/GredesCerber/StayHub"><img src="assets/cards/stayhub-ru.svg" alt="StayHub" width="49%"></a>
+<a href="https://github.com/GredesCerber/agent-crew"><img src="assets/cards/agentcrew-ru.webp" alt="agent-crew" width="400"></a>
+<a href="https://github.com/GredesCerber/claude-mascot"><img src="assets/cards/mascot-ru.webp" alt="claude-mascot" width="400"></a>
+<a href="https://gredescerber.github.io/matstat-lab/"><img src="assets/cards/statum-ru.webp" alt="STATUM LAB" width="400"></a>
+<a href="https://github.com/GredesCerber/employee-feedback"><img src="assets/cards/feedback-ru.webp" alt="employee-feedback" width="400"></a>
+<a href="https://github.com/GredesCerber/EduBase4Teachers"><img src="assets/cards/edubase-ru.webp" alt="EduBase4Teachers" width="400"></a>
+<a href="https://github.com/GredesCerber/StayHub"><img src="assets/cards/stayhub-ru.webp" alt="StayHub" width="400"></a>
 </p>
 
 Код: [agent-crew](https://github.com/GredesCerber/agent-crew) · [claude-mascot](https://github.com/GredesCerber/claude-mascot) · [matstat-lab](https://github.com/GredesCerber/matstat-lab) · [employee-feedback](https://github.com/GredesCerber/employee-feedback) · [EduBase4Teachers](https://github.com/GredesCerber/EduBase4Teachers) · [StayHub](https://github.com/GredesCerber/StayHub)
