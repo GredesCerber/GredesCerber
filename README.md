@@ -4,7 +4,7 @@
   <img src="assets/banner.svg" alt="anhedonia" width="100%">
 </p>
 
-<p align="center"><b>AI-assisted developer</b> · web apps, desktop software, developer tools<br>Open to work and freelance · <a href="https://t.me/GredesCerber">Telegram</a></p>
+<p align="center"><b>AI-assisted developer</b> · from idea to a working product<br>Web apps, desktop software, developer tools<br>Open to work and freelance · <a href="https://t.me/GredesCerber">Telegram</a></p>
 
 ## About
 
@@ -26,7 +26,7 @@
 
 Code: [agent-crew](https://github.com/GredesCerber/agent-crew) · [claude-mascot](https://github.com/GredesCerber/claude-mascot) · [matstat-lab](https://github.com/GredesCerber/matstat-lab) · [employee-feedback](https://github.com/GredesCerber/employee-feedback) · [EduBase4Teachers](https://github.com/GredesCerber/EduBase4Teachers) · [StayHub](https://github.com/GredesCerber/StayHub)
 
-Also: [agent-meter](https://github.com/GredesCerber/agent-meter) (local monitor for AI agent costs and limits) · [agent-playbook](https://github.com/GredesCerber/agent-playbook) (one setup for Claude Code, Codex and Antigravity) · [overgrown-cursor](https://github.com/GredesCerber/overgrown-cursor) (moss grows on an idle cursor) · [adal-eval](https://github.com/GredesCerber/adal-eval) (students rate each other by clear criteria) · [adal-azamat](https://github.com/GredesCerber/adal-azamat) (online course on integrity with tests and a certificate) · [fair-path-adam](https://github.com/GredesCerber/fair-path-adam) (multiplayer game about honest choices).
+Also: [blotfolk](https://github.com/GredesCerber/blotfolk) (your Claude Code subagents as pixel creatures at work) · [exam-rehearsal](https://github.com/GredesCerber/exam-rehearsal) (turns notes into a quiz, a mock test or spoken answers) · [agent-playbook](https://github.com/GredesCerber/agent-playbook) (one setup for Claude Code, Codex and Antigravity) · [overgrown-cursor](https://github.com/GredesCerber/overgrown-cursor) (moss grows on an idle cursor) · [adal-eval](https://github.com/GredesCerber/adal-eval) (students rate each other by clear criteria) · [adal-azamat](https://github.com/GredesCerber/adal-azamat) (online course on integrity with tests and a certificate) · [fair-path-adam](https://github.com/GredesCerber/fair-path-adam) (multiplayer game about honest choices).
 
 ## Stack
 

@@ -4,7 +4,7 @@
   <img src="assets/banner.svg" alt="anhedonia" width="100%">
 </p>
 
-<p align="center"><b>AI-assisted разработчик</b> · веб-приложения, десктопный софт, инструменты для разработчиков<br>Открыт к работе и фрилансу · <a href="https://t.me/GredesCerber">Telegram</a></p>
+<p align="center"><b>AI-assisted разработчик</b> · от идеи до рабочего продукта<br>Веб-приложения, десктопный софт, инструменты для разработчиков<br>Открыт к работе и фрилансу · <a href="https://t.me/GredesCerber">Telegram</a></p>
 
 ## Обо мне
 
@@ -26,7 +26,7 @@
 
 Код: [agent-crew](https://github.com/GredesCerber/agent-crew) · [claude-mascot](https://github.com/GredesCerber/claude-mascot) · [matstat-lab](https://github.com/GredesCerber/matstat-lab) · [employee-feedback](https://github.com/GredesCerber/employee-feedback) · [EduBase4Teachers](https://github.com/GredesCerber/EduBase4Teachers) · [StayHub](https://github.com/GredesCerber/StayHub)
 
-Ещё: [agent-meter](https://github.com/GredesCerber/agent-meter) (локальный монитор расходов и лимитов ИИ-агентов) · [agent-playbook](https://github.com/GredesCerber/agent-playbook) (одна настройка для Claude Code, Codex и Antigravity) · [overgrown-cursor](https://github.com/GredesCerber/overgrown-cursor) (курсор обрастает мхом) · [adal-eval](https://github.com/GredesCerber/adal-eval) (студенты оценивают друг друга по понятным критериям) · [adal-azamat](https://github.com/GredesCerber/adal-azamat) (онлайн-курс о честности с тестами и сертификатом) · [fair-path-adam](https://github.com/GredesCerber/fair-path-adam) (игра для компании о честном выборе).
+Ещё: [blotfolk](https://github.com/GredesCerber/blotfolk) (субагенты Claude Code в виде пиксельных существ за работой) · [exam-rehearsal](https://github.com/GredesCerber/exam-rehearsal) (превращает конспект в тест, пробный экзамен или устные ответы) · [agent-playbook](https://github.com/GredesCerber/agent-playbook) (одна настройка для Claude Code, Codex и Antigravity) · [overgrown-cursor](https://github.com/GredesCerber/overgrown-cursor) (курсор обрастает мхом) · [adal-eval](https://github.com/GredesCerber/adal-eval) (студенты оценивают друг друга по понятным критериям) · [adal-azamat](https://github.com/GredesCerber/adal-azamat) (онлайн-курс о честности с тестами и сертификатом) · [fair-path-adam](https://github.com/GredesCerber/fair-path-adam) (игра для компании о честном выборе).
 
 ## Стек
 
