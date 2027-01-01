@@ -1,16 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
-<title>anhedonia — Phosphor lock</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<title>anhedonia</title>
 <defs>
 <filter id="grain" x="0%" y="0%" width="100%" height="100%">
 <feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" seed="18"/>
 <feColorMatrix type="saturate" values="0"/>
 </filter>
-<radialGradient id="shade" r=".68"><stop offset=".38" stop-opacity="0"/><stop offset="1" stop-opacity=".93"/></radialGradient>
+<radialGradient id="shade" r=".68"><stop offset=".38" stop-opacity="0"/><stop offset="1" stop-opacity=".9"/></radialGradient>
 <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><path stroke="#000" stroke-width="1.5" d="M0 1H4"/></pattern>
 <pattern id="ticks" width="80" height="14" patternUnits="userSpaceOnUse"><path stroke="#888" d="M0 0V13M20 0V4M40 0V6M60 0V4"/></pattern>
 <filter id="soft" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
-<radialGradient id="screen"><stop stop-color="#242424"/><stop offset="1" stop-color="#080808"/></radialGradient>
-<g id="type" transform="translate(257 132)" fill="none" stroke-width="7" stroke-linejoin="round" stroke-linecap="square" aria-label="anhedonia">
+<radialGradient id="screen" cy=".42"><stop stop-color="#262625"/><stop offset=".55" stop-color="#121211"/><stop offset="1" stop-color="#050505"/></radialGradient>
+<linearGradient id="sink" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".17"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="fall" maskUnits="userSpaceOnUse" x="0" y="232" width="1200" height="70"><rect y="232" width="1200" height="70" fill="url(#sink)"/></mask>
+<filter id="worn" x="-2%" y="-10%" width="104%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".035 .5" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -4 3.3" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+<g id="type" transform="translate(178 126) scale(1.25)" fill="none" stroke-width="7" stroke-linejoin="round" stroke-linecap="square" aria-label="anhedonia">
 <path transform="translate(0 0)" d="M4 33Q7 25 20 25H28Q44 25 44 41V76M44 48H17Q2 48 2 62T17 76H26Q38 76 44 65"/>
 <path transform="translate(78 0)" d="M2 25V76M2 42Q7 25 25 25Q44 25 44 44V76"/>
 <path transform="translate(156 0)" d="M2 0V76M2 42Q7 25 25 25Q44 25 44 44V76"/>
@@ -21,24 +24,30 @@
 <path transform="translate(546 0)" d="M9 25H23V76M6 76H40M23 2V6"/>
 <path transform="translate(624 0)" d="M4 33Q7 25 20 25H28Q44 25 44 41V76M44 48H17Q2 48 2 62T17 76H26Q38 76 44 65"/>
 </g>
-<clipPath id="read"><rect x="-70" width="64" height="400"><animate attributeName="x" values="-70;1250;1250" keyTimes="0;.74;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
-<clipPath id="tear"><path d="M0 173H1200V181H0ZM0 196H1200V199H0Z"/></clipPath>
+<clipPath id="read"><rect x="-90" width="84" height="420"><animate attributeName="x" values="-90;1250;1250" keyTimes="0;.74;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="tear"><path d="M0 172H1200V182H0ZM0 204H1200V208H0Z"/></clipPath>
 <style>
 .sync {animation: slip 14s steps(1) infinite}
 @keyframes slip {0%,81%,82.2%,100%{opacity:0}81.1%{opacity:1;transform:translateX(-26px)}81.7%{opacity:.8;transform:translateX(13px)}}
+@media (prefers-reduced-motion:reduce){.sync{animation:none;opacity:0}}
 </style>
 </defs>
-<rect width="1200" height="400" fill="#050505"/>
-<rect width="1200" height="400" fill="url(#screen)"/>
-<g fill="url(#ticks)" opacity=".65"><rect x="80" y="56" width="1041" height="14"/><rect x="80" y="56" width="1041" height="14" transform="translate(0 400) scale(1 -1)"/></g>
-<path stroke="#aaa" fill="none" d="M76 184H108M92 168V200M1092 184H1124M1108 168V200M592 76L600 83L608 76M592 324L600 317L608 324"/>
-<use href="#type" stroke="#fff" filter="url(#soft)" opacity=".45"/>
-<use href="#type" stroke="#d0d0d0"/>
+<rect width="1200" height="420" fill="#050505"/>
+<rect width="1200" height="420" fill="url(#screen)"/>
+<g fill="none" stroke="#fff">
+<g opacity=".055"><circle cx="600" cy="176" r="330"/><circle cx="600" cy="176" r="322" stroke-width="5" stroke-dasharray="1 11"/><circle cx="600" cy="176" r="246"/></g>
+<g opacity=".1"><path d="M600 10V60M600 292V330M210 176H262M938 176H990"/><circle cx="600" cy="176" r="288" stroke-width="2" stroke-dasharray="130 322"><animateTransform attributeName="transform" type="rotate" from="0 600 176" to="360 600 176" dur="90s" repeatCount="indefinite"/></circle></g></g>
+<g fill="url(#ticks)" opacity=".75"><rect x="40" y="22" width="1121" height="14"/><rect x="40" y="22" width="1121" height="14" transform="translate(0 420) scale(1 -1)"/></g>
+<path stroke="#9a9a96" stroke-width="1.5" fill="none" d="M40 176H76M58 158V194M1124 176H1160M1142 158V194M588 42L600 52L612 42M588 378L600 368L612 378"/>
+<g mask="url(#fall)"><use href="#type" transform="translate(0 470) scale(1 -1)" stroke="#fff" filter="url(#soft)"/></g>
+<use href="#type" stroke="#fff" filter="url(#soft)" opacity=".5"/>
+<use href="#type" stroke="#77776f" stroke-width="7" opacity=".55"/>
+<use href="#type" stroke="#e4e4de" filter="url(#worn)"/>
 <g clip-path="url(#read)" stroke="white"><use href="#type" filter="url(#soft)"/><use href="#type" stroke-width="9"/></g>
-<g class="sync" clip-path="url(#tear)"><rect width="1200" height="400" fill="#111"/><use href="#type" stroke="white"/></g>
-<rect x="953" y="155" width="28" height="57" fill="#eee"><animate attributeName="opacity" values="1;.08" calcMode="discrete" dur="1.8s" repeatCount="indefinite"/></rect>
-<rect width="1200" height="400" fill="url(#lines)" opacity=".68"/>
-<rect width="1200" height="400" filter="url(#grain)" opacity=".13"/>
-<rect width="1200" height="400" fill="url(#shade)"/>
-<text x="600" y="267" fill="#bcbcbc" font-family="monospace" font-size="18" letter-spacing="4" text-anchor="middle">educator · developer · researcher</text>
+<g class="sync" clip-path="url(#tear)"><rect width="1200" height="420" fill="#111"/><use href="#type" stroke="white"/></g>
+<rect x="1046" y="155" width="33" height="70" fill="#d9d6b4"><animate attributeName="opacity" values="1;.1" calcMode="discrete" dur="1.8s" repeatCount="indefinite"/></rect>
+<rect width="1200" height="420" fill="url(#lines)" opacity=".6"/>
+<rect width="1200" height="420" filter="url(#grain)" opacity=".13"/>
+<rect width="1200" height="420" fill="url(#shade)"/>
+<text x="600" y="318" fill="#bdbdb7" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="27" letter-spacing="4" text-anchor="middle">educator · developer · researcher</text>
 </svg>
